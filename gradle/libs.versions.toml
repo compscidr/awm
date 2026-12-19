@@ -1,6 +1,6 @@
 [versions]
 accompanist-permissions = "0.37.3"
-activity-compose = "1.13.0"
+activity-compose = "1.13.1"
 agp = "9.5.3"
 appcompat = "1.8.0"
 compose_bom = "2026.12.00"
